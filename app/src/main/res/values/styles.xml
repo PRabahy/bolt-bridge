@@ -1,0 +1,9 @@
+<resources>
+    <!-- Dark clock and battery icons on the light screen; the night version flips them. -->
+    <bool name="light_bars">true</bool>
+    <style name="AppTheme" parent="@android:style/Theme.DeviceDefault.DayNight">
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:windowLightStatusBar">@bool/light_bars</item>
+        <item name="android:windowLightNavigationBar">@bool/light_bars</item>
+    </style>
+</resources>

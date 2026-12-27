@@ -1,0 +1,4 @@
+<resources>
+    <color name="accent">#6BB6F5</color><color name="card">#1E2126</color><color name="page">#111316</color>
+    <color name="text">#ECEEF1</color><color name="soft">#A3A9B3</color><color name="good">#6FCF87</color><color name="warn">#F0A860</color>
+</resources>
